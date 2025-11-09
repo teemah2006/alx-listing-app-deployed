@@ -52,4 +52,12 @@ interface CardProps {
   property: PropertyProps,
 }
 
+export interface BookingProps {
+  propertyName: string,
+    price: number,
+    bookingFee: number,
+    totalNights: number,
+    startDate: string,
+}
+
 export type { CardProps, ButtonProps };

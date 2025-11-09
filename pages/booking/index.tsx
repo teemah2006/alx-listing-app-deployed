@@ -5,10 +5,11 @@ import CancellationPolicy from "@/components/booking/CancellationPolicy"
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 import axios from "axios";
+import { BookingProps } from "@/interfaces";
 export default function BookingPage() {
   const router = useRouter();
   const { id } = router.query;
-  const [bookingDetails, setbookingDetails] = useState();
+  const [bookingDetails, setbookingDetails] = useState<BookingProps>();
   const [loading, setLoading] = useState(true);
 
    useEffect(() => {
@@ -33,7 +34,7 @@ export default function BookingPage() {
     <div className="container mx-auto p-6">
       <div className="grid grid-cols-2 gap-6">
         <BookingForm />
-        <OrderSummary bookingDetails={bookingDetails} />
+        {bookingDetails ? <OrderSummary bookingDetails={bookingDetails} /> : null}
         <CancellationPolicy/>
       </div>
     </div>
