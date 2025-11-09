@@ -1,3 +1,4 @@
+'use client';
 import axios from "axios";
 import { useState } from "react";
 
@@ -31,10 +32,11 @@ const BookingForm = () => {
     setError("");
 
     try {
-      const response = await axios.post("/api/bookings", formData);
+      await axios.post("/api/bookings", formData);
       alert("Booking confirmed!");
     } catch (error) {
       setError("Failed to submit booking.");
+      console.error("Booking submission error:", error);
     } finally {
       setLoading(false);
     }

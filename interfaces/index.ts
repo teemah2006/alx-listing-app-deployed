@@ -11,9 +11,11 @@ export interface PillProps {
 interface ButtonProps {
   text?: string;
   color?: string;
+  action?: ()=> void;
 }
 
 export interface PropertyProps {
+  id: number | number,
     name: string,
     address: {
       state: string,

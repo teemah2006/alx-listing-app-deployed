@@ -1,4 +1,5 @@
-import { PROPERTYLISTINGSAMPLE } from "@/constants/index";
+'use client';
+
 import { useRouter } from "next/router";
 import axios from "axios";
 import { useState, useEffect } from "react";
@@ -15,7 +16,7 @@ export default function PropertyPage() {
     const fetchProperty = async () => {
       if (!id) return;
       try {
-        const response = await axios.get(`/api/properties/${id}`);
+        const response = await axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/properties/${id}`);
         setProperty(response.data);
       } catch (error) {
         console.error("Error fetching property details:", error);
@@ -33,11 +34,13 @@ export default function PropertyPage() {
 
   if (!property) return <p>Property not found</p>;
 
+  const propertyIdValue: string | number = (Array.isArray(id) ? id[0] : id) ?? property.id;
+
   return (
     <div className="">
       <PropertyDetail property={property} />
 
-      <ReviewSection propertyId={id} />
+      <ReviewSection propertyId={propertyIdValue} />
     </div>
   );
 }

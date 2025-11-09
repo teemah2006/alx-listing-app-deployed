@@ -44,7 +44,7 @@ const PropertyDetail: React.FC<{ property: PropertyProps }> = ({ property }) => 
       </div>
         </div>
         
-      <BookingSection price={property.price}/>
+      <BookingSection property={property}/>
       </div>
 
       

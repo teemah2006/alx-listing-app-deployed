@@ -10,7 +10,7 @@ import { useRouter } from "next/router";
 const Card: React.FC<CardProps> = ({ property}) => {
   const router = useRouter()
  return (
-    <div className="h-[422px] w-[380px] cursor-pointer hover:shadow-md hover:rounded-lg  p-4" onClick={() => router.push(`/property/${property.name}`)}>
+    <div className="h-[422px] w-[380px] cursor-pointer hover:shadow-md hover:rounded-lg  p-4" onClick={() => router.push(`/property/${property.id}`)}>
       <Image className="rounded-lg" src={property.image} width={378.56} height={299.37} alt="house image" />
       <div className="p-2 flex gap-2 mt-2">
         {property.category.map((cat) => (

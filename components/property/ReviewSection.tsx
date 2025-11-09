@@ -1,15 +1,16 @@
+'use client';
 import Image from "next/image";
 import axios from "axios";
 import { useEffect, useState } from "react";
 import { reviewProps } from "@/interfaces";
-const ReviewSection: React.FC<{ propertyId: any }> = ({ propertyId }) => {
+const ReviewSection: React.FC<{ propertyId: number|string }> = ({ propertyId }) => {
   const [reviews, setReviews] = useState<reviewProps[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const fetchReviews = async () => {
       try{
-        const response = await axios.get(`/api/properties/${propertyId}/reviews`);
+        const response = await axios.get(`${process.env.NEXT_PUBLIC_API_BASE_URL}/properties/${propertyId}/reviews`);
         setReviews(response.data);
       } catch (error) {
         console.error("Error fetching reviews:", error);

@@ -1,5 +1,6 @@
 import Logo from "@/public/assets/logos/ALX.png";
 import Image from "next/image";
+import Link from "next/link";
 const Footer = () => {
     return (
         <footer className="bg-[#34967C] text-gray-300 pt-4 text-center mt-12">
@@ -20,40 +21,40 @@ const Footer = () => {
                         <div>
                             <h3 className="text-lg font-semibold">Explore</h3>
                         <ul className="space-y-2 mt-4">
-                            <li><a href="/">Apartment in Dubai</a></li>
-                            <li><a href="/">Hotels in New York</a></li>
-                            <li><a href="/">Villa in Spain</a></li>
-                            <li><a href="/">Mansion in Indonesia</a></li>
+                            <li><Link href="/">Apartment in Dubai</Link></li>
+                            <li><Link href="/">Hotels in New York</Link></li>
+                            <li><Link href="/">Villa in Spain</Link></li>
+                            <li><Link href="/">Mansion in Indonesia</Link></li>
                         </ul>
                         </div>
                         <div>
                             <h3 className="text-lg font-semibold">Company</h3>
                             <ul className="space-y-2 mt-4">
-                            <li><a href="/">About us</a></li>
-                            <li><a href="/">Blog</a></li>
-                            <li><a href="/">Career</a></li>
-                            <li><a href="/">Customers</a></li>
-                            <li><a href="/">Brand</a></li>
+                            <li><Link href="/">About us</Link></li>
+                            <li><Link href="/">Blog</Link></li>
+                            <li><Link href="/">Career</Link></li>
+                            <li><Link href="/">Customers</Link></li>
+                            <li><Link href="/">Brand</Link></li>
                         </ul>
                         </div>
                         <div>
                             <h3 className="text-lg font-semibold">Help</h3>
                             <ul className="space-y-2 mt-4">
-                            <li><a href="/">Support</a></li>
-                            <li><a href="/">Cancel booking</a></li>
-                            <li><a href="/">Refunds processes</a></li>
+                            <li><Link href="/">Support</Link></li>
+                            <li><Link href="/">Cancel booking</Link></li>
+                            <li><Link href="/">Refunds processes</Link></li>
                             </ul>
                         </div>
                     </section>
                 </div>
                 <div className="text-center space-y-4 lg:space-y-0  lg:text-left flex flex-col lg:flex-row justify-between items-center mt-6 border-t border-gray-300 pt-4">
                     <p>Some hotel requires you to cancel more than 24 hours before check-in. 
-                        Details <a href="/" className="text-green-800">here</a></p>
+                        Details <Link href="/" className="text-green-800">here</Link></p>
                     <ul className="flex space-x-4 items-center justify-center text-sm lg:text-md ">
-                            <li><a href="/">Terms of service</a></li>
-                            <li><a href="/">Policy Service</a></li>
-                            <li><a href="/">Cookie policy</a></li>
-                            <li><a href="/">Partners</a></li>
+                            <li><Link href="/">Terms of service</Link></li>
+                            <li><Link href="/">Policy Service</Link></li>
+                            <li><Link href="/">Cookie policy</Link></li>
+                            <li><Link href="/">Partners</Link></li>
                     </ul>
                 </div>
 
